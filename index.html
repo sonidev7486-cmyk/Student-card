@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Info Card</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Student Info Card Generator</h1>
+    <div class="main-container">
+        <div class="form-container ">
+            <label for="name">Student Name:-</label>
+            <input type="text" name="" id="name" placeholder="Enter your name">
+
+             <label for="roll">Roll No:-</label>
+            <input type="number" name="" id="roll" placeholder="Enter your Roll no">
+
+             <label for="email"> StudentEmail:-</label>
+            <input type="email" name="" id="email" placeholder="Enter your E-mail">
+
+             <label for="age">Student Age:-</label>
+            <input type="number" name="" id="age" placeholder="Enter your Age">
+
+             <label for="gender">Gender:-</label>
+             <div class="radio-group">
+            <label> <input type="radio" name="gender" value="Male">Male</label>
+             <label> <input type="radio" name="gender" value="Female">Female</label>
+            </div>
+
+              <label for="gender">Courses:-</label>
+             <div class="checkbox-group">
+            <label> <input type="checkbox" name="web" value="web">Web</label>
+             <label> <input type="checkbox" name="data science" value="data science">Data Science</label>
+            </div>
+
+
+           <label for="marks">Marks:-</label>
+           <span id="marksValue">50</span>/100
+           <input type="range" name="" id="marks" min="00" max="100" value="50">
+           <label for="photo">Upload Student Photo</label>
+           <input type="File" id="photo" accept="image/*"/>
+           <button id="GeneratorBtn">Generate Card</button>
+        </div>
+        <!-- Card Display -->
+          <div class="card-container">  
+            <div class="student-card" id="studentcard">
+                <img src="https://picsum.photos/200/300" class="student-photo" id="cardImage" alt="Student Photo">
+                <h2 id="cardName">Student Name:-</h2>
+                <p id="cardRoll">Roll no:-</p>
+                <p id="cardEmail">E-mail:-</p>
+                <p id="cardAge">Age:-</p>
+                <p id="cardGender">Gender:-</p>
+                <p id="cardCourses">Courses:-</p>
+                <p id="cardMarks">Marks:-</p>
+            </div>
+         </div> 
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
